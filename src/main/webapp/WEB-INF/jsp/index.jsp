@@ -99,7 +99,7 @@
         <div class="logo">Student Management</div>
 
         <div class="nav-links">
-            <a href="login">Sign In</a>
+            <a href="home">Home</a>
             <a href="register">Sign Up</a>
         </div>
     </div>
